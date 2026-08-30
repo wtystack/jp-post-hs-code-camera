@@ -14,6 +14,7 @@ import { nomikaiConfig } from "@/demos/nomikai/config";
 import { postmortemConfig } from "@/demos/postmortem/config";
 import { johoConfig } from "@/demos/joho/config";
 import { rouletteConfig } from "@/demos/roulette/config";
+import { hscodeConfig } from "@/demos/hscode/config";
 
 export const registry: Record<string, DemoConfig> = {
   keigo: keigoConfig,
@@ -25,5 +26,6 @@ export const registry: Record<string, DemoConfig> = {
   nomikai: nomikaiConfig,
   postmortem: postmortemConfig,
   joho: johoConfig,
-  roulette: rouletteConfig
+  roulette: rouletteConfig,
+  hscode: hscodeConfig
 };
